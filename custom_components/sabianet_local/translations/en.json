@@ -1,0 +1,260 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SabiaNet panel",
+        "description": "Address of the Sabiana SabiaNet touch panel on your network.",
+        "data": {
+          "host": "IP address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the panel at this address.",
+      "not_sabianet": "This address does not answer like a SabiaNet panel.",
+      "no_units": "The panel answered, but no supported fan coil was found."
+    },
+    "abort": {
+      "already_configured": "This panel is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "room_temperature": {
+        "name": "Room temperature"
+      },
+      "water_temperature": {
+        "name": "Water temperature (T3)"
+      },
+      "t2_temperature": {
+        "name": "T2 temperature"
+      },
+      "set_point_in_use": {
+        "name": "Set point in use"
+      },
+      "fan_output": {
+        "name": "Fan output (0-10)"
+      },
+      "input_voltage": {
+        "name": "0-10 V input"
+      },
+      "last_contact": {
+        "name": "Last contact"
+      },
+      "dip_switches": {
+        "name": "Dip switches"
+      },
+      "alarms": {
+        "name": "Alarms"
+      },
+      "counter": {
+        "name": "Counter {number}"
+      },
+      "network_group": {
+        "name": "Network group"
+      }
+    },
+    "binary_sensor": {
+      "thermo_request": {
+        "name": "Thermostat request"
+      },
+      "fan_running": {
+        "name": "Fan running"
+      },
+      "problem": {
+        "name": "Alarm"
+      },
+      "window_open": {
+        "name": "Window (IN2)"
+      },
+      "hotel_reduction_active": {
+        "name": "Hotel reduction active"
+      },
+      "heater_on": {
+        "name": "Electric heater"
+      },
+      "remote_off": {
+        "name": "Remote off (IN1)"
+      },
+      "season_transition": {
+        "name": "Season change-over"
+      },
+      "input_in1": {
+        "name": "Input IN1"
+      },
+      "input_in2": {
+        "name": "Input IN2"
+      },
+      "lnc": {
+        "name": "LNC output"
+      },
+      "lna": {
+        "name": "LNA output"
+      },
+      "tmb_plus3_mode": {
+        "name": "T-MB ±3 mode"
+      },
+      "tmb_ntc_off": {
+        "name": "T-MB probe off"
+      },
+      "relay": {
+        "name": "Relay {number}"
+      }
+    },
+    "number": {
+      "offset_ntc_probe": {
+        "name": "T-MB probe offset"
+      },
+      "set_point_summer": {
+        "name": "Summer set point"
+      },
+      "set_point_winter": {
+        "name": "Winter set point"
+      },
+      "t2_change_fan_to_cool": {
+        "name": "T2 change-over to cooling"
+      },
+      "t2_change_fan_to_heat": {
+        "name": "T2 change-over to heating"
+      },
+      "t2_change_hysteresis": {
+        "name": "T2 change-over hysteresis"
+      },
+      "fan_on_heat": {
+        "name": "T3 fan on (heating)"
+      },
+      "fan_on_cool": {
+        "name": "T3 fan on (cooling)"
+      },
+      "t3_hysteresis_for_fan": {
+        "name": "T3 fan control hysteresis"
+      },
+      "fan_off_time": {
+        "name": "Fan max off time (antistratification)"
+      },
+      "rl2_on_time": {
+        "name": "Antistratification on time"
+      },
+      "post_fan_time": {
+        "name": "Post-ventilation time"
+      },
+      "hysteresis_on_set": {
+        "name": "Thermoregulation hysteresis"
+      },
+      "set_point_dead_zone": {
+        "name": "Dead zone central set point"
+      },
+      "dead_zone_range": {
+        "name": "Dead zone range"
+      },
+      "decompensation_t1_delta": {
+        "name": "T1 compensation delta"
+      },
+      "fan_min_volts": {
+        "name": "ECM voltage min speed"
+      },
+      "fan_med_volts": {
+        "name": "ECM voltage medium speed"
+      },
+      "fan_max_volts": {
+        "name": "ECM voltage max speed"
+      },
+      "auto_winter_min_volts": {
+        "name": "ECM auto min voltage winter"
+      },
+      "auto_winter_max_volts": {
+        "name": "ECM auto max voltage winter"
+      },
+      "auto_summer_min_volts": {
+        "name": "ECM auto min voltage summer"
+      },
+      "auto_summer_max_volts": {
+        "name": "ECM auto max voltage summer"
+      },
+      "proportional_band_summer": {
+        "name": "Summer proportional band"
+      },
+      "proportional_band_winter": {
+        "name": "Winter proportional band"
+      },
+      "set_variation_range_from_tmb": {
+        "name": "Set point change allowed from T-MB"
+      },
+      "delay_pump_time": {
+        "name": "Pump delay time"
+      },
+      "off_time_pump_summer": {
+        "name": "Pump off time in summer"
+      },
+      "on_time_pump_summer": {
+        "name": "Pump minimum on time in summer"
+      },
+      "anti_freeze_temp": {
+        "name": "Antifreeze temperature"
+      },
+      "energy_saving_delta_t": {
+        "name": "Energy saving temperature delta"
+      },
+      "set_variation_plus3_mode": {
+        "name": "Set point change (±3 mode)"
+      },
+      "limit_summer_min": {
+        "name": "Summer set point minimum"
+      },
+      "limit_summer_max": {
+        "name": "Summer set point maximum"
+      },
+      "limit_winter_min": {
+        "name": "Winter set point minimum"
+      },
+      "limit_winter_max": {
+        "name": "Winter set point maximum"
+      }
+    },
+    "switch": {
+      "anti_freeze_on": {
+        "name": "Antifreeze function"
+      },
+      "energy_saving_on": {
+        "name": "Energy saving function"
+      },
+      "iaq_on": {
+        "name": "IAQ function"
+      },
+      "set_point_reduction_on": {
+        "name": "Hotel mode (set point reduction)"
+      },
+      "lock_all": {
+        "name": "Keypad lock: all"
+      },
+      "lock_on_off": {
+        "name": "Keypad lock: on/off"
+      },
+      "lock_mode": {
+        "name": "Keypad lock: mode"
+      },
+      "lock_set_point": {
+        "name": "Keypad lock: set point"
+      },
+      "lock_fan": {
+        "name": "Keypad lock: fan"
+      }
+    },
+    "select": {
+      "set_point_reduction_value": {
+        "name": "Hotel mode reduction",
+        "state": {
+          "3": "3 °C",
+          "4": "4 °C",
+          "5": "5 °C",
+          "6": "6 °C"
+        }
+      }
+    },
+    "button": {
+      "sync_tmb_clock": {
+        "name": "Sync T-MB clock"
+      }
+    }
+  }
+}

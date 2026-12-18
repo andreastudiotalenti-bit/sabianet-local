@@ -1,0 +1,260 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pannello SabiaNet",
+        "description": "Indirizzo del pannello touch Sabiana SabiaNet nella tua rete.",
+        "data": {
+          "host": "Indirizzo IP"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Non riesco a raggiungere il pannello a questo indirizzo.",
+      "not_sabianet": "A questo indirizzo non risponde un pannello SabiaNet.",
+      "no_units": "Il pannello risponde, ma non ho trovato fan coil compatibili."
+    },
+    "abort": {
+      "already_configured": "Questo pannello è già configurato."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "room_temperature": {
+        "name": "Temperatura stanza"
+      },
+      "water_temperature": {
+        "name": "Temperatura acqua (T3)"
+      },
+      "t2_temperature": {
+        "name": "Temperatura T2"
+      },
+      "set_point_in_use": {
+        "name": "Setpoint in uso"
+      },
+      "fan_output": {
+        "name": "Uscita ventola (0-10)"
+      },
+      "input_voltage": {
+        "name": "Ingresso 0-10 V"
+      },
+      "last_contact": {
+        "name": "Ultimo contatto"
+      },
+      "dip_switches": {
+        "name": "Dip switch"
+      },
+      "alarms": {
+        "name": "Allarmi"
+      },
+      "counter": {
+        "name": "Contatore {number}"
+      },
+      "network_group": {
+        "name": "Gruppo di rete"
+      }
+    },
+    "binary_sensor": {
+      "thermo_request": {
+        "name": "Richiesta termostato"
+      },
+      "fan_running": {
+        "name": "Ventola in funzione"
+      },
+      "problem": {
+        "name": "Allarme"
+      },
+      "window_open": {
+        "name": "Finestra (IN2)"
+      },
+      "hotel_reduction_active": {
+        "name": "Riduzione Hotel attiva"
+      },
+      "heater_on": {
+        "name": "Resistenza elettrica"
+      },
+      "remote_off": {
+        "name": "Spento da remoto (IN1)"
+      },
+      "season_transition": {
+        "name": "Cambio stagione in corso"
+      },
+      "input_in1": {
+        "name": "Ingresso IN1"
+      },
+      "input_in2": {
+        "name": "Ingresso IN2"
+      },
+      "lnc": {
+        "name": "Uscita LNC"
+      },
+      "lna": {
+        "name": "Uscita LNA"
+      },
+      "tmb_plus3_mode": {
+        "name": "T-MB modo ±3"
+      },
+      "tmb_ntc_off": {
+        "name": "Sonda T-MB esclusa"
+      },
+      "relay": {
+        "name": "Relè {number}"
+      }
+    },
+    "number": {
+      "offset_ntc_probe": {
+        "name": "Offset sonda T-MB"
+      },
+      "set_point_summer": {
+        "name": "Setpoint estate"
+      },
+      "set_point_winter": {
+        "name": "Setpoint inverno"
+      },
+      "t2_change_fan_to_cool": {
+        "name": "T2 cambio stato → raffreddamento"
+      },
+      "t2_change_fan_to_heat": {
+        "name": "T2 cambio stato → riscaldamento"
+      },
+      "t2_change_hysteresis": {
+        "name": "T2 cambio stagione isteresi"
+      },
+      "fan_on_heat": {
+        "name": "T3 ventilatore ON riscaldamento"
+      },
+      "fan_on_cool": {
+        "name": "T3 ventilatore ON raffreddamento"
+      },
+      "t3_hysteresis_for_fan": {
+        "name": "Isteresi T3 per ventilatore"
+      },
+      "fan_off_time": {
+        "name": "Tempo max OFF ventilatore (antistratificazione)"
+      },
+      "rl2_on_time": {
+        "name": "Tempo ON antistratificazione"
+      },
+      "post_fan_time": {
+        "name": "Tempo post ventilazione"
+      },
+      "hysteresis_on_set": {
+        "name": "Isteresi sui set"
+      },
+      "set_point_dead_zone": {
+        "name": "Set centro zona morta"
+      },
+      "dead_zone_range": {
+        "name": "Range zona morta"
+      },
+      "decompensation_t1_delta": {
+        "name": "Delta scompensazione T1"
+      },
+      "fan_min_volts": {
+        "name": "ECM tensione velocità minima"
+      },
+      "fan_med_volts": {
+        "name": "ECM tensione velocità media"
+      },
+      "fan_max_volts": {
+        "name": "ECM tensione velocità massima"
+      },
+      "auto_winter_min_volts": {
+        "name": "ECM tensione minima auto inverno"
+      },
+      "auto_winter_max_volts": {
+        "name": "ECM tensione massima auto inverno"
+      },
+      "auto_summer_min_volts": {
+        "name": "ECM tensione minima auto estate"
+      },
+      "auto_summer_max_volts": {
+        "name": "ECM tensione massima auto estate"
+      },
+      "proportional_band_summer": {
+        "name": "Banda proporzionale estate"
+      },
+      "proportional_band_winter": {
+        "name": "Banda proporzionale inverno"
+      },
+      "set_variation_range_from_tmb": {
+        "name": "Range variazione set da T-MB"
+      },
+      "delay_pump_time": {
+        "name": "Pompa, tempo di ritardo"
+      },
+      "off_time_pump_summer": {
+        "name": "Pompa, tempo di OFF estate"
+      },
+      "on_time_pump_summer": {
+        "name": "Pompa, tempo minimo ON estate"
+      },
+      "anti_freeze_temp": {
+        "name": "Temperatura antigelo"
+      },
+      "energy_saving_delta_t": {
+        "name": "Delta T risparmio energetico"
+      },
+      "set_variation_plus3_mode": {
+        "name": "Valore variazione set (modo ±3)"
+      },
+      "limit_summer_min": {
+        "name": "Setpoint estate minimo"
+      },
+      "limit_summer_max": {
+        "name": "Setpoint estate massimo"
+      },
+      "limit_winter_min": {
+        "name": "Setpoint inverno minimo"
+      },
+      "limit_winter_max": {
+        "name": "Setpoint inverno massimo"
+      }
+    },
+    "switch": {
+      "anti_freeze_on": {
+        "name": "Funzione antigelo"
+      },
+      "energy_saving_on": {
+        "name": "Funzione risparmio energetico"
+      },
+      "iaq_on": {
+        "name": "Funzione IAQ"
+      },
+      "set_point_reduction_on": {
+        "name": "Modo Hotel (riduzione set)"
+      },
+      "lock_all": {
+        "name": "Blocco tastiera: tutto"
+      },
+      "lock_on_off": {
+        "name": "Blocco tastiera: acceso/spento"
+      },
+      "lock_mode": {
+        "name": "Blocco tastiera: modo"
+      },
+      "lock_set_point": {
+        "name": "Blocco tastiera: temperatura"
+      },
+      "lock_fan": {
+        "name": "Blocco tastiera: ventola"
+      }
+    },
+    "select": {
+      "set_point_reduction_value": {
+        "name": "Riduzione set modo Hotel",
+        "state": {
+          "3": "3 °C",
+          "4": "4 °C",
+          "5": "5 °C",
+          "6": "6 °C"
+        }
+      }
+    },
+    "button": {
+      "sync_tmb_clock": {
+        "name": "Sincronizza orologio T-MB"
+      }
+    }
+  }
+}
