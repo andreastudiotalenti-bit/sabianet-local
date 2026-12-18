@@ -119,16 +119,30 @@ class SabianetClient:
 
 
 def command_accepted(text: str) -> bool:
-    """True if the panel's (possibly malformed) reply says result: true."""
+    """True unless the panel's (possibly malformed) reply is empty or refuses.
+
+    Normally the reply holds {"result": true}; some firmware sends only a
+    bare chunk terminator ("0"), which also means the command was taken.
+    """
+    if not text.strip():
+        return False
+    if _result_value(text) is False:
+        return False
+    return True
+
+
+def _result_value(text: str) -> bool | None:
+    """The "result" value found in the reply, or None if there is none."""
     start = text.find("{")
     while start != -1:
         end = text.find("}", start)
         if end == -1:
             break
         try:
-            if json.loads(text[start : end + 1]).get("result") is True:
-                return True
+            value = json.loads(text[start : end + 1]).get("result")
+            if isinstance(value, bool):
+                return value
         except (ValueError, AttributeError):
             pass
         start = text.find("{", start + 1)
-    return False
+    return None
